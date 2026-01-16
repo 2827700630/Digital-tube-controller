@@ -1,0 +1,6 @@
+../Core/Src/segment_display.c:22:6:display_digit	16	static
+../Core/Src/segment_display.c:51:6:set_dp	16	static
+../Core/Src/segment_display.c:71:15:switch_channel	24	static
+../Core/Src/segment_display.c:450:6:display_digit_on_channel	24	static
+../Core/Src/segment_display.c:480:6:display_dp_on_channel	24	static
+../Core/Src/segment_display.c:497:6:splitNumber	32	static

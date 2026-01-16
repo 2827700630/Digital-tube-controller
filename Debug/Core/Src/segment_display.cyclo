@@ -1,0 +1,6 @@
+../Core/Src/segment_display.c:22:6:display_digit	2
+../Core/Src/segment_display.c:51:6:set_dp	2
+../Core/Src/segment_display.c:71:15:switch_channel	23
+../Core/Src/segment_display.c:450:6:display_digit_on_channel	4
+../Core/Src/segment_display.c:480:6:display_dp_on_channel	3
+../Core/Src/segment_display.c:497:6:splitNumber	4
